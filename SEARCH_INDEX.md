@@ -8,10 +8,10 @@
 - **2027**: data/game-metadata.json, data/roadmap.json
 - **2028**: data/game-metadata.json, data/roadmap.json
 - **20409**: data/sources/bibliography.json
-- **2288**: data/player-stats.json
-- **22t13**: data/player-stats.json
+- **2409**: data/player-stats.json
 - **25773**: data/sources/bibliography.json
 - **26t20**: data/game-metadata.json, data/player-stats.json, data/roadmap.json, data/sources/bibliography.json
+- **29t14**: data/player-stats.json
 - **48h**: data/sources/bibliography.json
 - **500k**: data/sources/bibliography.json
 - **69544**: data/player-stats.json
@@ -1148,4 +1148,4 @@
 - **youtube**: data/sources/bibliography.json
 - **zone**: data/guides/building-guide.json
 
-_Generated: 2026-11-22T13:56:18.044332+00:00_
+_Generated: 2026-11-29T14:55:36.254404+00:00_
